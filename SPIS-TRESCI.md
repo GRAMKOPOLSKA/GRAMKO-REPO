@@ -12,7 +12,11 @@ nie przeglądaj całego repo.
 | `notes/` | Notatki o preferencjach i konfiguracji |
 
 ## Skille
-(na razie brak)
+Źródło: oficjalne [WordPress/agent-skills](https://github.com/WordPress/agent-skills) (licencja GPL-2.0+, kopia 18.12.2026, commit e6d9f2b). Pod nową stronę gramko.pl.
+- `skills/wp-block-themes/` — motywy blokowe: theme.json, szablony, style
+- `skills/wp-patterns/` — wzorce bloków (gotowe sekcje i układy stron)
+- `skills/wp-block-development/` — budowa własnych bloków Gutenberga
+- `skills/wp-playground/` — testowa strona WordPress w przeglądarce (bez ruszania żywej strony)
 
 ## Pluginy
 (na razie brak)
